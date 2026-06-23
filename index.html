@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple personal portfolio landing page with about, projects, and contact sections."
+    />
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="logo" href="#top" aria-label="Personal portfolio home">Portfolio</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">Front-End Student</p>
+          <h1 id="hero-title">Hi, I am building my portfolio.</h1>
+          <p>
+            This landing page introduces my work, learning goals, and future
+            projects in a clean, responsive layout.
+          </p>
+          <a class="button" href="#projects">View Projects</a>
+        </div>
+        <figure class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+            srcset="
+              https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80   600w,
+              https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80   900w,
+              https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80 1200w
+            "
+            sizes="(max-width: 760px) 100vw, 48vw"
+            alt="Laptop on a desk showing a code editor"
+          />
+        </figure>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Focused on useful, accessible web pages.</h2>
+        </div>
+        <div class="section-body">
+          <p>
+            I am learning front-end development by practicing HTML, CSS, layout
+            systems, responsive design, and accessibility. This page is a
+            starting point for future portfolio updates.
+          </p>
+          <p>
+            My goal is to create websites that are easy to read, simple to
+            navigate, and usable across desktop and mobile screens.
+          </p>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Placeholder work for future projects.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Responsive Landing Page</h3>
+            <p>
+              A placeholder for a future marketing page built with semantic HTML
+              and responsive CSS.
+            </p>
+          </article>
+          <article class="project-card">
+            <h3>Personal Blog Layout</h3>
+            <p>
+              A future writing space for notes, tutorials, and progress updates
+              from my front-end learning path.
+            </p>
+          </article>
+          <article class="project-card">
+            <h3>Interactive Web App</h3>
+            <p>
+              A planned project that will practice forms, user feedback, and
+              reusable interface components.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let us connect.</h2>
+        </div>
+        <div class="contact-card">
+          <p>
+            This section can later include a real email address, social links,
+            or a contact form.
+          </p>
+          <a class="button secondary" href="mailto:hello@example.com">hello@example.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Personal Portfolio. Built with semantic HTML and CSS.</p>
+    </footer>
+  </body>
+</html>
